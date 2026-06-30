@@ -1,4 +1,4 @@
-# Liquidity, Not Strategy
+# Liquidity, Not Strategy: An Honest Machine-Learning Study of On-Chain Memecoin Selection
 
 **An honest, fully-reproducible machine learning study of on-chain memecoin selection.**
 
