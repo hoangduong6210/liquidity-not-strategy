@@ -61,6 +61,18 @@ universal impossibility. See the paper's *Limitations* section.
 
 Sole author and contributor. (Independent research; no co-authors.)
 
+## Citation
+
+```bibtex
+@misc{hoang2026liquidity,
+  author       = {Duong Viet Hoang},
+  title        = {Liquidity, Not Strategy: An Honest Machine-Learning Study of On-Chain Memecoin Selection},
+  year         = {2026},
+  note         = {Preliminary workshop draft},
+  howpublished = {\url{https://github.com/hoangduong6210/liquidity-not-strategy}}
+}
+```
+
 ## License
 
 - Paper content (`PAPER.pdf`, `figs/`): **CC BY 4.0**
