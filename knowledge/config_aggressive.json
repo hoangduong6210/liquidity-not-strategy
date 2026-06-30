@@ -1,0 +1,34 @@
+{
+  "_note": "Minimal config for paper reproduction — only parameters the phantom-free simulator reads.",
+  "trader": {
+    "risk_per_trade_usd": 10,
+    "hard_stop_loss_pct": -40
+  },
+  "guardian": {
+    "lp_pull_drop_pct": 0.4,
+    "lp_pull_min_liq_usd": 2000
+  },
+  "execution": {
+    "_comment": "GIỮ NGUYÊN khối execution từ SAFE (C5 — phòng tuyến cuối, KHÔNG nới).",
+    "enabled": true,
+    "pool_fee_pct_default": 0.3,
+    "pool_fee_pct_by_dex": {
+      "raydium": 0.25,
+      "pumpfun": 1.0,
+      "pumpswap": 1.0,
+      "meteora": 0.3,
+      "unknown": 0.5
+    },
+    "sol_price_usd": 150,
+    "base_fee_sol": 5e-06,
+    "priority_fee_sol": 0.0008,
+    "priority_fee_sol_congested": 0.01,
+    "liquidity_half_factor": 0.5,
+    "max_entry_slippage_pct": 4.0,
+    "max_roundtrip_cost_pct": 12.0,
+    "min_trade_usd": 5.0,
+    "liquidity_aware_sizing": true,
+    "tail_pool_fraction_warn": 0.5,
+    "exit_liq_factor": 0.6
+  }
+}
