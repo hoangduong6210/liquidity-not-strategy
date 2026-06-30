@@ -1,10 +1,14 @@
 # Liquidity, Not Strategy
 
-**An honest, fully-reproducible machine-learning study of on-chain memecoin selection — where the edge isn't, and why.**
+**An honest, fully-reproducible machine learning study of on-chain memecoin selection.**
 
-> **Headline.** In illiquid memecoin markets the binding constraint on returns is **pool liquidity (execution) — not exit timing or selection.** Using a phantom-free, execution-realistic backtester and a leakage-robust evaluation protocol, we show that the convex "let-it-ride" thesis fails (the automated-market-maker pool caps your realizable upside, and there is effectively no fat tail to harvest), and that free-data selection yields **no clean out-of-sample edge**. A naive protocol's apparent +0.85R edge is shown to be a data-leakage artifact.
+> **Headline result.** In illiquid on-chain memecoin markets, **pool liquidity (execution)** — not exit strategy or ML-based selection — is the binding constraint on realizable returns. Using a phantom-free constant-product AMM backtester and a strict leakage-robust evaluation protocol (temporal split, validation-only tuning, untouched test, bootstrap CIs), we show:
+>
+> - The convex "let-it-ride" thesis fails: AMM pools cap upside; the fat tail does not exist in practice (max 16.5×; only 1.7% reach 5×).
+> - Free-data selection yields no clean out-of-sample edge (test EV −0.04R, 95% CI [−2.43, +2.23]).
+> - Apparent edges (+0.85R) under naive protocols are data-leakage artifacts.
 
-📄 **[`PAPER.pdf`](PAPER.pdf)** — the paper (6 pages, 4 figures, 20 references).
+📄 [PAPER.pdf](PAPER.pdf) — 6-page workshop paper (4 figures, 20 references).
 
 ---
 
