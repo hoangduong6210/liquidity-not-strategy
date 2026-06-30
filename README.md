@@ -69,7 +69,7 @@ Sole author and contributor. (Independent research; no co-authors.)
   title        = {Liquidity, Not Strategy: An Honest Machine-Learning Study of On-Chain Memecoin Selection},
   year         = {2026},
   note         = {Preliminary workshop draft},
-  howpublished = {\url{https://github.com/hoangduong6210/liquidity-not-strategy}}
+  howpublished = {\url{https://github.com/hoangduong6210/liquidity-not-strategy-on-chain-memecoin-selection}}
 }
 ```
 
